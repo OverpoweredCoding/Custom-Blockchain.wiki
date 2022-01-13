@@ -17,9 +17,11 @@ npm index.js
 # Links
 If you don't have node, npm, and git installed, here's the linked to get all of them:
 
+```
 https://git-scm.com/downloads
 https://nodejs.org/en/download/
 https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
+```
 
 # Thanks
 Thanks for reading! I hope you found this useful!
